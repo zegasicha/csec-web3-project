@@ -1,0 +1,17 @@
+# Secrets & wallet keys (NEVER commit)
+.env
+.env.*
+*.key
+*.pem
+
+# Smart contract build artifacts
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/lib/
+
+# Node / Frontend
+node_modules/
+web/dist/
+.DS_Store
+Thumbs.db
